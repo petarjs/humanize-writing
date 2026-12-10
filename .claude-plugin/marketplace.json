@@ -1,0 +1,22 @@
+{
+  "name": "petarjs-humanize-writing",
+  "owner": {
+    "name": "Petar Slovic",
+    "email": "petarslovic@gmail.com"
+  },
+  "metadata": {
+    "description": "Humanize AI-generated text using the person's own words and voice patterns, without detector tricks",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "humanize-writing",
+      "description": "Teach agents to humanize text by building from real quotes and natural voice patterns instead of trying to trick AI detectors",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/humanize-writing"
+      ]
+    }
+  ]
+}
